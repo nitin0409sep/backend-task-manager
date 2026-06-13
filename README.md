@@ -1,4 +1,4 @@
-# Task Manager API
+# Task Manager
 
 Express, MongoDB, JWT backend for the task management machine test.
 
